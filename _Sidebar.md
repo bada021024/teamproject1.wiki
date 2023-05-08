@@ -9,6 +9,6 @@
 
 <h1>03 협업</h1>
 <ul>
-<li>개발일지</li>
+<li>[개발일지](https://github.com/bada021024/teamproject1/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)</li>
 <li>프로젝트 참여자</li>
 </ul>
