@@ -1,10 +1,6 @@
 # 카페 매출 관리 프로그램 함수 설명
 -----------------
 
-![image](https://user-images.githubusercontent.com/130723495/236805079-2fcd034b-245a-457c-962a-862834c2d8b7.png)
-
-
-
 ## mini project 주제
 카페 매출 관리 시스템
 
