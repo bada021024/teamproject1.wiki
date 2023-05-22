@@ -65,24 +65,22 @@
 
 ### 10. menu 파일에 메뉴목록 저장하기
 카페의 메뉴를 저장하는 함수이다, 프로그램이 종료될때 자동으로 실행된다.
+<img width="306" alt="KakaoTalk_20230522_231920812" src="https://github.com/bada021024/teamproject1/assets/130723495/3ffc48b3-de3f-4dd3-92d4-7fba04855ae6">
 
 
 ### 11. menu 파일에서 메뉴 불러오기.
 카페의 메뉴를 기록했던 정보를 불러오는 함수이다, 프로그램이 시작할때 자동으로 실행된다.
+<img width="214" alt="KakaoTalk_20230522_231815372" src="https://github.com/bada021024/teamproject1/assets/130723495/6422fe53-02c9-4671-aea1-7838028a0675">
 
 
 ### 12. 전날 매출 불러오기
 score.txt파일에 기록된 전날 매출을 불러오는 함수이다, 프로그램이 시작할때 자동으로 실행된다.
+<img width="214" alt="KakaoTalk_20230522_231815372" src="https://github.com/bada021024/teamproject1/assets/130723495/62783ffc-a084-4f6f-bb8c-1e1e4173cb28">
 
 ### 13. 오늘 매출 기록하기
 score.txt파일에 오늘 매출을 기록하는 함수이다, 프로그램이 종료될때 자동으로 실행된다.
+<img width="306" alt="KakaoTalk_20230522_231920812" src="https://github.com/bada021024/teamproject1/assets/130723495/c7214212-5612-451d-9de1-a64439cc7d0e">
 
 
-
-
-## 개발환경 및 언어
-
-* 개발환경 : 리눅스 및 vscode 와 repl.it
-* 언어 : c언어
 
 
