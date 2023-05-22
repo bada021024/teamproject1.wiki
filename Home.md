@@ -5,7 +5,7 @@
 
 ## **02 기술 상세**
 * [함수 설명](https://github.com/bada021024/teamproject1/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
-* [개발 환경 및 언어]()
+* [개발 환경 및 언어](https://github.com/bada021024/teamproject1/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EC%96%B8%EC%96%B4)
 ## **03 협업**
 * [개발일정](https://github.com/bada021024/teamproject1/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * [프로젝트 참여자](https://github.com/bada021024/teamproject1/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
