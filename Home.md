@@ -1,1 +1,1 @@
-Welcome to the teamproject1 wiki!
+Welcome to the teamproject1 wik
