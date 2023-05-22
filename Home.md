@@ -5,7 +5,7 @@
 
 ## **02 기술 상세 🖥️**
 * [함수 설명](https://github.com/bada021024/teamproject1/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
-* [함수 실행 결과](https://github.com/bada021024/teamproject1/wiki/%ED%95%A8%EC%88%98-%EA%B2%B0%EA%B3%BC-%EC%9D%B4%EB%AF%B8%EC%A7%80)
+* [함수 실행 결과](https://github.com/bada021024/teamproject1/wiki/%ED%95%A8%EC%88%98-%EC%8B%A4%ED%96%89-%EA%B2%B0%EA%B3%BC)
 * [개발 환경 및 언어](https://github.com/bada021024/teamproject1/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EC%96%B8%EC%96%B4)
 
 ## **03 협업 🤝**
