@@ -9,5 +9,5 @@
 * [기술 상세](https://github.com/bada021024/teamproject1/wiki/%EA%B8%B0%EC%88%A0-%EC%83%81%EC%84%B8)
 
 ## **03 협업**
-* [개발일지](https://github.com/bada021024/teamproject1/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+* [개발일정](https://github.com/bada021024/teamproject1/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * [프로젝트 참여자](https://github.com/bada021024/teamproject1/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
