@@ -4,7 +4,7 @@
 작성된 메뉴들의 정보를 이용해 당일의 주문 내역을 기록하고 매출을 계산해 줍니다.
 
 ## **02 기술 상세 🖥️**
-* [함수 설명](https://github.com/bada021024/teamproject1/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
+* [함수 설명 md페이지](https://github.com/bada021024/teamproject1/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
 * [함수 실행 결과](https://github.com/bada021024/teamproject1/wiki/%ED%95%A8%EC%88%98-%EC%8B%A4%ED%96%89-%EA%B2%B0%EA%B3%BC)
 * [개발 환경 및 언어](https://github.com/bada021024/teamproject1/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EC%96%B8%EC%96%B4)
 
